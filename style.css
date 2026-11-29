@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+button {
+    background: #16834a;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d6035;
+}
+
+input, select {
+    padding: 10px;
+    margin: 6px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.slider {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px;
+}
+
+.product {
+    min-width: 150px;
+    padding: 15px;
+    text-align: center;
+    background: #e8f5e9;
+    border-radius: 10px;
+}
+
+#cart p {
+    border-bottom: 1px solid #dddddd;
+    padding: 8px;
+}
