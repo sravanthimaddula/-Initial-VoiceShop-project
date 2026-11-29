@@ -29,3 +29,6 @@ that uses offline voice recognition.
 5. Run:
    python app.py
 6. Open http://127.0.0.1:5000
+
+
+
